@@ -36,6 +36,7 @@ A curated list of awesome crypto tools for traders, researchers, and enthusiasts
 
 ## Tools
 
+- [Prediction Index](https://predictionindex.xyz/)
 - [Nottelabs](https://x.com/nottecore)
 - [Heaven DEX](https://x.com/heavendex)
 - [Polycule Bot](https://x.com/polycule_bot)
@@ -127,6 +128,8 @@ Some launchpads to trade memecoins:
 
 ## Trading Tools
 
+- [MobyScreener](https://www.mobyscreener.com/)
+- [BasedBot](https://www.basedbot.app/)
 - [Forex Factory - To check macro news](https://www.forexfactory.com/)
 - [AGGR - Free seconds timeframe](https://aggr.trade/wwsl)
 - [Scout - Token Sentiment Analysis](https://scout.darkresearch.ai/)
