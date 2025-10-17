@@ -6,7 +6,7 @@ A curated list of awesome crypto tools for traders, researchers, and enthusiasts
 - [What is AVA?](#what-is-ava)
 - [Tutorials](#tutorials)
 - [Community](#community)
-- [ICM Tools](#icm-tools)
+- [Tools](#tools)
 - [KOLs](#kols)
 - [Memecoin Launchpads](#memecoin-launchpads)
 - [Crypto Insights](#crypto-insights)
@@ -34,7 +34,7 @@ A curated list of awesome crypto tools for traders, researchers, and enthusiasts
 - [Remilia](https://www.remilia.org/) 🌍
 - [Mondcoon](https://t.me/Airdrops_Mondcoon) 🌍
 
-## ICM Tools
+## Tools
 
 - [Nottelabs](https://x.com/nottecore)
 - [Heaven DEX](https://x.com/heavendex)
@@ -51,7 +51,6 @@ Some accounts to follow to stay updated about the crypto market:
 - [exitpumpBTC](https://x.com/exitpumpBTC)
 - [skepticalxbt](https://x.com/skepticalxbt)
 - [game_for_one](https://x.com/game_for_one)
-- [fzn0x](https://x.com/fzn0x)
 - [DeItaone](https://x.com/DeItaone)
 - [VannaCharmer](https://x.com/VannaCharmer)
 - [tradoorrr](https://x.com/tradoorrr)
